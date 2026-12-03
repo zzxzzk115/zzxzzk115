@@ -63,7 +63,7 @@ I also enjoy getting retro games and software running on handhelds.
 
 - [OmniLyrics](https://github.com/zzxzzk115/OmniLyrics) ![Stars](https://img.shields.io/github/stars/zzxzzk115/OmniLyrics?style=social)<br>Cross-platform lyrics on the desktop, in the terminal, and in status bars, with bilingual karaoke support.
 
-- [MCHOSE Control Linux](https://github.com/zzxzzk115/mchose-control-linux)<br>DPI, sensor rotation, and per-app presets for MCHOSE mice on Linux, with a GUI, CLI, and KDE integration. Based on [mchose-linux](https://github.com/alexfrih/mchose-linux).
+- [MCHOSE Control Linux](https://github.com/zzxzzk115/mchose-control-linux) ![Stars](https://img.shields.io/github/stars/zzxzzk115/mchose-control-linux?style=social)<br>DPI, sensor rotation, and per-app presets for MCHOSE mice on Linux, with a GUI, CLI, and KDE integration. Based on [mchose-linux](https://github.com/alexfrih/mchose-linux).
 
 - [必学堂 (Bixuetang)](https://github.com/zzxzzk115/bixuetang) ![Stars](https://img.shields.io/github/stars/zzxzzk115/bixuetang?style=social)<br>A gamified self-study app for open courses, with prerequisite-based learning paths, progress tracking, video notes, and spaced repetition.
 
